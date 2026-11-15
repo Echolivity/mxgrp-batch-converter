@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# MXGRP Batch Converter
+ MXGRP Batch Converter
 
 **Maschine kits → Ableton Live 12 Drum Racks.**
 
